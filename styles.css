@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; 
+    color: #333333;
+    background-image: url(bg_img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    filter: blur(body);
+}
+
+header {
+    background-color: #074047; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    
+}
+
+h2 {
+    color: #074047; /* Green headings */
+}
+
+footer {
+    background-color: #b0c7ca; 
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.hobby-item {
+    margin-bottom: 20px;
+}
+
+.hobby-item img {
+    max-width: 300px;
+    height: auto;
+    border: 1px solid #cccccc; 
+}
+
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 10px 30px; 
+    display: inline-block;
+    transition: background-color 0.3s; 
+}
+
+nav a:hover {
+    background-color: #b0c7ca;
+    text-decoration: none; 
+}
